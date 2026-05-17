@@ -552,10 +552,7 @@ def _quad_trace(name: str, corners, visible: bool) -> go.Mesh3d:
     if len(corners) != 4:
         return go.Mesh3d(
             x=[], y=[], z=[],
-            i=[],     image_paths = _canonicalize_images_for_pipeline(image_paths, cache_dir)
-
-    # ── Step 1: Segmentation of main object on every frame ───────────────────
-j=[], k=[],
+            i=[], j=[], k=[],
             name=name,
             visible=visible,
         )
